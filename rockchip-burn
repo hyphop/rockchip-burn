@@ -704,6 +704,7 @@ download_image(){
 }
 
 decompress_image(){
+    UP
 	PKG=dl/$FILE
 	IMG=${PKG%.*}
 
